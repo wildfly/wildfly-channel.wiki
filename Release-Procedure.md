@@ -2,7 +2,7 @@ the `wildfly-channel` project relies on a GitHub action to create its release.
 
 # Create a PR to prepare the release
 
-The PR should only contain changes to the `.github/project.yaml` file and specifies the version to release and the next version to set in the POM (with a trailing `-SNAPSHOT`.
+The PR should only contain changes to the `.github/project.yml` file and specifies the version to release and the next version to set in the POM (with a trailing `-SNAPSHOT`.
 
 This PR must be pushed to this repository. Pushing it to a fork will not create a release.
 

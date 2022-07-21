@@ -14,6 +14,6 @@ Once merged, a GitHub action will update the Maven project and release them on J
 
 The GitHub action will deploy the release to Nexus. The corresponding staging repositories must be closed and released to make the release available in the JBoss Maven repository.
 
-# Update the release
+# Update GitHub release note
 
 The GitHub action will create a tag corresponding to the release. We can then use GitHub UI to create release notes from this tag.
